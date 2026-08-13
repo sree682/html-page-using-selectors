@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Selectors Example</title>
+</head>
+<body>
+
+    <h1 id="heading">Hello World</h1>
+    <p class="text">First Paragraph</p>
+    <p class="text">Second Paragraph</p>
+    <button>Click Me</button>
+
+    <script>
+        // Select elements using different selectors
+        let idElement = document.getElementById("heading");
+        let classElements = document.getElementsByClassName("text");
+        let tagElement = document.getElementsByTagName("button");
+        let firstElement = document.querySelector(".text");
+        let allElements = document.querySelectorAll(".text");
+
+        console.log(idElement);
+        console.log(classElements);
+        console.log(tagElement);
+        console.log(firstElement);
+        console.log(allElements);
+    </script>
+
+</body>
+</html>
